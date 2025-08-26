@@ -1,0 +1,8 @@
+/* App.css */
+body {
+  background-image: url('./assets/5aff5e55bd9ece719d1705e0421cf4a5.jpg');
+  background-size: cover;
+  background-position: center;
+  margin: 0;
+  min-height: 100vh;
+}
